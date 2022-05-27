@@ -1,1 +1,3 @@
 TBD
+
+`bibix.genRuleImplTemplateKt`
