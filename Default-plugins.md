@@ -1,17 +1,17 @@
-curl
-jvm
-java
-maven
-bibix
+- curl
+- jvm
+- java
+- maven
+- bibix
 
 
-from bibix.plugins() import **
+`from bibix.plugins() import **`
 
-ktjvm
-protobuf
-grpc
-scala
-junit5
-scalatest
-cputils
-zip
+- ktjvm
+- protobuf
+- grpc
+- scala
+- junit5
+- scalatest
+- cputils
+- zip
